@@ -34,9 +34,17 @@
 .line-skeleton { height:18px; margin:14px; }
 .line-skeleton.short { width:45%; margin-top:0; }
 @media (max-width:900px) { .product-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media (max-width:900px) and (min-width:651px) {
+  .listing-controls { grid-template-columns:1fr 1fr; }
+  .poster-title { min-height:190px; }
+}
 @media (max-width:650px) {
   .listing-page { padding-top:16px; }
-  .poster-title h1 { font-size:52px; }
+  .poster-title { min-height:176px; padding:24px 20px; box-shadow:5px 5px 0 var(--ink); }
+  .poster-title h1 { font-size:54px; }
+  .poster-sticker { right:18px; top:18px; width:86px; height:86px; font-size:10px; }
+  .poster-sticker strong { font-size:16px; }
+  .poster-kicker { font-size:10px; }
   .listing-controls { grid-template-columns:1fr 1fr; }
   .listing-controls .search-wrap { grid-column:1/-1; }
   .product-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }

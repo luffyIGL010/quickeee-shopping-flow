@@ -1,4 +1,4 @@
-.coupons-page { padding:28px 0; }
+.coupons-page { padding:28px 0 64px; }
 .coupon-layout { display:grid; grid-template-columns:minmax(0,1fr) 320px; gap:24px; align-items:start; }
 .manual-coupon { border:var(--border); background:var(--yellow); box-shadow:var(--shadow); padding:16px; margin-bottom:24px; }
 .manual-coupon label { display:block; font-weight:800; margin-bottom:8px; }

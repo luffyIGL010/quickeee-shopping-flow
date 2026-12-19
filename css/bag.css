@@ -1,8 +1,8 @@
-.bag-page { padding:28px 0; }
+.bag-page { padding:28px 0 64px; }
 .bag-layout { display:grid; grid-template-columns:minmax(0,1fr) 360px; gap:28px; align-items:start; }
-.page-heading { font-family:var(--font-display); font-size:60px; line-height:1; margin:0 0 20px; text-transform:uppercase; }
+.page-heading { font-family:var(--font-display); font-size:60px; line-height:.95; margin:0 0 24px; text-transform:uppercase; letter-spacing:-.5px; }
 .bag-lines { display:grid; gap:12px; }
-.bag-line { display:grid; grid-template-columns:140px 1fr auto; gap:16px; padding:12px; border:var(--border); background:var(--white); }
+.bag-line { display:grid; grid-template-columns:140px 1fr auto; gap:16px; padding:12px; border:var(--border); background:var(--white); box-shadow:4px 4px 0 #d2cfbf; }
 .bag-line img { width:140px; height:150px; object-fit:cover; border:2px solid var(--ink); }
 .bag-product h2 { margin:4px 0; font-size:18px; }
 .bag-product select { min-height:44px; border:2px solid var(--ink); background:var(--paper); }

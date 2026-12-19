@@ -1,4 +1,4 @@
-.checkout-page { background:var(--white); min-height:calc(100vh - 52px); padding:28px 0; }
+.checkout-page { background:linear-gradient(135deg,#fff 0,#fff 72%,#f2f0e8 72%,#f2f0e8 100%); min-height:calc(100vh - 52px); padding:28px 0 64px; }
 .checkout-layout { display:grid; grid-template-columns:minmax(0,1fr) 380px; gap:32px; align-items:start; }
 .checkout-main { max-width:760px; }
 .checkout-page .page-heading { font-size:52px; }
