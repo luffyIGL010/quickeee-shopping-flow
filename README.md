@@ -4,7 +4,7 @@ DROPZONE is a mock streetwear and sneaker shopping experience for Quickeee. It b
 
 ## Live demo
 
-[Add deployed static-site URL here]
+https://quickeee-shopping-flow.vercel.app/
 
 ## Screenshots
 
