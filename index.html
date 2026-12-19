@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>DROPZONE — Shop</title>
+  <link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/listing.css">
+</head>
+<body>
+  <div id="header"></div>
+  <main class="container listing-page">
+    <div class="poster-title"><h1>Fresh <em>drops</em></h1></div>
+    <section class="listing-controls" aria-label="Search and filters">
+      <div class="search-wrap"><label for="search">Search</label><input id="search" type="search" placeholder="Try hoodie or sneaker"></div>
+      <div><label for="category">Category</label><select id="category"><option value="">All categories</option></select></div>
+      <div class="price-filter">
+        <label for="min-price">Min ₹<input id="min-price" type="number" min="0" placeholder="0"></label>
+        <label for="max-price">Max ₹<input id="max-price" type="number" min="0" placeholder="5000"></label>
+      </div>
+      <div><label for="sort">Sort</label><select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="discount">Discount: high first</option></select></div>
+    </section>
+    <section id="products" aria-live="polite"></section>
+  </main>
+  <div id="footer"></div>
+  <script type="module" src="js/pages/listing.js"></script>
+</body>
+</html>
