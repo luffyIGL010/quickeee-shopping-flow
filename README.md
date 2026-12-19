@@ -52,9 +52,8 @@ Plain HTML/CSS/JavaScript keeps the beginner-friendly code easy to inspect and e
 2. Install or enable the Live Server extension.
 3. Right-click `index.html` and select **Open with Live Server**.
 
-ES modules require an origin and may not work consistently when opened with `file://`. A static server supplies that origin and allows browser module loading.
 
-Alternative: run `python3 -m http.server 4173`, then visit `http://localhost:4173`.
+
 
 ## Folder structure
 
