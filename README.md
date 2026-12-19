@@ -8,7 +8,25 @@ https://quickeee-shopping-flow.vercel.app/
 
 ## Screenshots
 
-Add desktop and 360px mobile screenshots here.
+### Product listing
+
+![DROPZONE product listing](screenshots/01-product-listing.png)
+
+### Variant picker
+
+![DROPZONE variant picker](screenshots/02-variant-picker.png)
+
+### Shopping bag
+
+![DROPZONE shopping bag](screenshots/03-shopping-bag.png)
+
+### Checkout
+
+![DROPZONE checkout and payment](screenshots/04-checkout.png)
+
+### Order success
+
+![DROPZONE order success](screenshots/05-order-success.png)
 
 ## Features
 
