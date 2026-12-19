@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DROPZONE — Coupons</title><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/coupons.css">
+</head><body><div id="header"></div><main class="container coupons-page">
+<div class="coupon-layout"><div>
+  <h1 class="page-heading">Unlock a deal</h1>
+  <form class="manual-coupon" id="coupon-form"><label for="coupon-code">Have a code?</label><div class="manual-row"><input id="coupon-code" autocomplete="off" placeholder="ENTER CODE"><button class="button" type="submit">Apply</button></div><p class="coupon-error" id="coupon-error" aria-live="polite"></p></form>
+  <section class="coupon-section"><h2>Available</h2><div class="coupon-grid" id="available"></div></section>
+  <section class="coupon-section"><h2>Unavailable</h2><div class="coupon-grid" id="unavailable"></div></section>
+</div><aside class="summary-card coupon-side"><h2>Bag total</h2><div id="coupon-subtotal"></div><a class="button" style="display:grid;text-align:center;text-decoration:none" href="bag.html">Back to bag</a></aside></div>
+</main><div id="footer"></div><script type="module" src="js/pages/coupons.js"></script></body></html>

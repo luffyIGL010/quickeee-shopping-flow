@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DROPZONE — Checkout</title><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/checkout.css">
+</head><body><div id="header"></div><main class="container checkout-page">
+<div class="checkout-layout"><div class="checkout-main">
+<h1 class="page-heading">Checkout</h1>
+<section class="quiet-panel" aria-labelledby="address-heading"><h2 id="address-heading">Delivery address</h2><div id="address-display"></div><div class="address-actions"><button class="button" type="button" id="change-address">Change</button><button class="button" type="button" id="new-address">Add new address</button></div><form id="address-form" class="address-form" hidden>
+<label>Name<input name="name" required></label><label>Phone<input name="phone" inputmode="numeric" maxlength="10" required></label><label class="full">Address<input name="address" required></label><label>Pincode<input name="pincode" inputmode="numeric" maxlength="6" required></label><label>City<input name="city" required></label><label class="full">State<input name="state" required></label><button class="button button-primary full" type="submit">Save address</button>
+</form></section>
+<section class="quiet-panel"><h2>Delivery slot</h2><div class="slot-grid"><label><input type="radio" name="slot" value="10:00 AM–1:00 PM" checked>10 AM–1 PM</label><label><input type="radio" name="slot" value="1:00 PM–4:00 PM">1 PM–4 PM</label><label><input type="radio" name="slot" value="4:00 PM–8:00 PM">4 PM–8 PM</label></div></section>
+<section class="quiet-panel" aria-labelledby="payment-heading"><h2 id="payment-heading">Payment</h2>
+<div class="payment-tabs" role="tablist"><button class="payment-tab active" type="button" role="tab" data-method="upi">UPI</button><button class="payment-tab" type="button" role="tab" data-method="card">Card</button><button class="payment-tab" type="button" role="tab" data-method="netbank">Net banking</button><button class="payment-tab" type="button" role="tab" data-method="cod">Cash on delivery</button></div>
+<div class="payment-panel active" data-panel="upi"><strong>Choose UPI app</strong><label class="payment-option"><input type="radio" name="upi-app" value="Google Pay" checked>Google Pay</label><label class="payment-option"><input type="radio" name="upi-app" value="PhonePe">PhonePe</label><label class="payment-option"><input type="radio" name="upi-app" value="Paytm">Paytm</label><label for="upi-id">UPI ID</label><input id="upi-id" type="text" placeholder="name@bank" autocomplete="off"></div>
+<div class="payment-panel" data-panel="card"><div class="card-fields">
+<label class="full">Card number<input id="card-number" type="tel" inputmode="numeric" maxlength="19" autocomplete="off" placeholder="4111 1111 1111 1111"><span class="card-type" id="card-type">Unknown</span></label><label>Expiry<input id="card-expiry" type="text" maxlength="5" placeholder="MM/YY" autocomplete="off"></label><label>CVV<input id="card-cvv" type="password" inputmode="numeric" maxlength="3" autocomplete="off"></label><label class="full">Name on card<input id="card-name" type="text" autocomplete="off"></label></div></div>
+<div class="payment-panel" data-panel="netbank"><input class="bank-search" id="bank-search" type="search" placeholder="Search banks"><div class="bank-grid" id="bank-grid"></div></div>
+<div class="payment-panel" data-panel="cod"><div id="cod-status"></div></div>
+<p class="error-message" id="payment-error" aria-live="polite"></p><p class="trust-note">🔒 Payments are mocked. No real money or card data is used.</p>
+</section></div>
+<aside class="checkout-summary" id="checkout-summary"></aside></div>
+</main><div id="footer"></div><div class="mobile-pay-bar" id="mobile-pay"><div class="mobile-pay-bar-details" id="mobile-summary"></div><button class="button button-primary pay-button" type="button" data-pay>Pay</button></div>
+<script type="module" src="js/pages/checkout.js"></script></body></html>

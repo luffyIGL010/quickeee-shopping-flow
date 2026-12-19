@@ -28,14 +28,14 @@ function imageFallback(event) {
   event.target.src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='750'%3E%3Crect width='100%25' height='100%25' fill='%23ddd'/%3E%3Ctext x='50%25' y='50%25' text-anchor='middle' dy='.3em' font-family='Arial' font-size='32'%3EDROPZONE%3C/text%3E%3C/svg%3E";
 }
 function render() {
-  const search = document.getElementById("search").value.trim().toLower().trim();
+  const search = document.getElementById("search").value.trim().toLowerCase();
   const chosenCategory = category.value;
   const min = Number(document.getElementById("min-price").value) || 0;
   const max = Number(document.getElementById("max-price").value) || Infinity;
   let filtered = products.filter(p =>
     (!chosenCategory || p.category === chosenCategory) &&
     p.price >= min && p.price <= max &&
-    (!search || `${p.brand} ${p.name} ${p.category}`.toLower().includes(search))
+    (!search || `${p.brand} ${p.name} ${p.category}`.toLowerCase().includes(search))
   );
   const sort = document.getElementById("sort").value;
   if (sort === "low") filtered.sort((a,b) => a.price-b.price);
