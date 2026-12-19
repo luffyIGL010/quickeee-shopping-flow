@@ -1,8 +1,8 @@
 .site-header { position:sticky; z-index:50; top:0; background:var(--white); border-bottom:var(--border); }
 .marquee { overflow:hidden; background:var(--yellow); border-bottom:2px solid var(--ink); font-size:12px; font-weight:800; height:28px; display:flex; align-items:center; white-space:nowrap; }
-.marquee div { min-width:max-content; animation:marquee 18s linear infinite; }
+.marquee div { min-width:max-content; animation:marquee 18s linear infinite; letter-spacing:.8px; }
 @keyframes marquee { to { transform:translateX(-50%); } }
-.header-main { height:68px; display:flex; align-items:center; justify-content:space-between; padding:0 max(16px, calc((100% - 1380px)/2)); }
+.header-main { height:72px; display:flex; align-items:center; justify-content:space-between; padding:0 max(16px, calc((100% - 1380px)/2)); }
 .logo { text-decoration:none; font-family:var(--font-display); font-size:34px; letter-spacing:.5px; }
 .logo span { color:var(--orange); }
 .header-main nav { display:flex; align-items:center; gap:20px; }
